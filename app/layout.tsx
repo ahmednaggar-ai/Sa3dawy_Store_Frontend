@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Inter } from "next/font/google";
 import "./globals.css";
 import { CartProvider } from "@/components/CartProvider";
@@ -14,8 +14,12 @@ const body = Inter({ subsets: ["latin"], variable: "--font-body" });
 export const metadata: Metadata = {
   title: { default: "Sa3dawy Store | Helmets, Riding Gear & Motorcycle Parts", template: "%s | Sa3dawy Store" },
   description: "All you need in motorcycles world in one place: helmets, safety gear, parts, accessories and a motorcycle showroom in New Cairo.",
-  icons: { icon: "/logo.png" },
+  // Icons come from app/favicon.ico, app/icon.png and app/apple-icon.png (Next.js file conventions)
+  applicationName: "Sa3dawy Store",
 };
+
+// Colours the mobile browser bar to match the black header
+export const viewport: Viewport = { themeColor: "#0b0b0b" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // Menu data for the header (kept small: it is serialized to the client component)
