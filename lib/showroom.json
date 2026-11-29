@@ -1,0 +1,2026 @@
+{
+ "importedAt": "2026-11-28T00:38:23.522Z",
+ "categories": [
+  {
+   "slug": "naked-and-street-bikes",
+   "name": "Naked & Street Bikes",
+   "source": "naked-&-street-bikes",
+   "bikes": [
+    "honda-hornet-black-2011",
+    "honda-cb1000r-2009-black",
+    "honda-monkey-125cc-white-2021",
+    "suzuki-gt-1983-green",
+    "kawasaki-z1000-2017-green-black"
+   ]
+  },
+  {
+   "slug": "sports-bikes",
+   "name": "Sports Bikes",
+   "source": "sports-bikes",
+   "bikes": [
+    "h2-kawasaki-ninja-2015-white",
+    "bmw-s1000rr-hp4-2013-white-and-blue",
+    "suzuki-hayabusa-2023-black",
+    "bmw-m1000rr-black-and-red-and-blue-2024",
+    "yamaha-r1m-2015-silver",
+    "bmw-s1000rr-2020-blue-white",
+    "honda-cbr250-1989-black",
+    "yamaha-r1m-2018-blue-silver",
+    "suzuki-hayabusa-2019-gray",
+    "bmw-s1000rr-2023-black",
+    "kawasaki-zx6r-2026-green",
+    "honda-cbr600rr-2007-blue",
+    "kawasaki-zx10r-2017-white-carbon"
+   ]
+  },
+  {
+   "slug": "cruising-bikes",
+   "name": "Cruising Bikes",
+   "source": "cruising-bikes",
+   "bikes": [
+    "qj-motor-srv-350-2026-off-white",
+    "honda-rebel-2024-blue",
+    "honda-vtx1300-2008-yellow",
+    "harley-davidson-iron-2020-silver",
+    "benda-chinchilla-2026-black",
+    "harley-davidson-road-glide-2024-blue",
+    "harley-davidson-rood-king-2020-brown",
+    "yamaha-raider-2009-silver",
+    "indian-super-scout-2025-black",
+    "harley-davidson-street-bob-2022-red",
+    "indian-road-master-dark-horse-2024-red",
+    "harley-davidson-sporster-s-2023-dark-gray",
+    "indian-chieftain-2023-black",
+    "harley-davidson-rood-king-2018-black",
+    "indian-chieftain-2016-silver"
+   ]
+  },
+  {
+   "slug": "touring-adventure-bikes",
+   "name": "Touring & Adventure Bikes",
+   "source": "touring-adventure-bikes",
+   "bikes": [
+    "honda-nc700-2012-red",
+    "ktm-390-adventure-2024-black-orange",
+    "bmw-k-1600-b-2023-dark-night",
+    "honda-goldwing-2006-gray"
+   ]
+  },
+  {
+   "slug": "scooters",
+   "name": "Scooters",
+   "source": "scooters",
+   "bikes": [
+    "aero-city-coco-17-3000watt-black-electric-scooter",
+    "aero-city-coco-17-3000wattblack-electric-scooter",
+    "bmw-ce-02-2024-black",
+    "bmw-ce-02-black-2024"
+   ]
+  },
+  {
+   "slug": "buggies-and-dirt-bike",
+   "name": "Buggies & Dirt Bike",
+   "source": "buggies & dirt bike",
+   "bikes": [
+    "ktm-450-sx-f-2017-orange",
+    "can-am-mvaerick-x3-x-ds-2023-black",
+    "electric-buggy-ssr-2026-black",
+    "electric-buggy-ssr-black-2026",
+    "can-am-ryker-2020-black",
+    "can-am-spyder-f3-2019-black",
+    "can-am-spyder-f3s-2019-blue",
+    "honda-rancher-4-4-2026-oily",
+    "can-am-ryker-black-2022",
+    "honda-rancher-4-4-2026-red",
+    "harley-davidson-tri-glide-ultra-2021-oily"
+   ]
+  },
+  {
+   "slug": "sport-touring",
+   "name": "Sport Touring",
+   "source": "sport-touring",
+   "bikes": [
+    "ducati-diavel-2013-blue",
+    "kawasaki-h2sxse-2018-green",
+    "ducati-x-diavel-2020-black",
+    "ducati-x-diavel-2018-white"
+   ]
+  },
+  {
+   "slug": "jet-ski",
+   "name": "Jet Ski",
+   "source": "jet-ski",
+   "bikes": [
+    "seadoo-spark-for3-90-2024-black-yellow"
+   ]
+  },
+  {
+   "slug": "boats",
+   "name": "Boats",
+   "source": "boats",
+   "bikes": [
+    "four-winns-sl222-2009-white"
+   ]
+  },
+  {
+   "slug": "golf-car",
+   "name": "Golf Car",
+   "source": "golf-car",
+   "bikes": [
+    "yamaha-golf-car-drive-2-2021-gray"
+   ]
+  },
+  {
+   "slug": "electric-car",
+   "name": "Electric Car",
+   "source": "electric-car",
+   "bikes": [
+    "renault-twizy-electric-car-2020-white"
+   ]
+  }
+ ],
+ "bikes": [
+  {
+   "slug": "honda-hornet-black-2011",
+   "source": "honda-hornet-black-2011",
+   "name": "Honda Hornet Black - 2011",
+   "category": "naked-and-street-bikes",
+   "make": "HONDA",
+   "model": "HORNET",
+   "year": 2011,
+   "km": "33.894",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/0827202516184368af2fe3e18e7.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/0827202516184368af2fe3e18e7.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516180668af2fbe36525.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516173568af2f9fca3dd.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516170368af2f7fb2857.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516162968af2f5de052c.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516155768af2f3d71cad.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516152268af2f1ab1568.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516145068af2efa850c6.jpg",
+    "https://assets.wuiltweb.com/233457/0827202516141368af2ed5c2100.jpg"
+   ]
+  },
+  {
+   "slug": "honda-cb1000r-2009-black",
+   "source": "honda-cb1000r-2009-black",
+   "name": "Honda CB1000R 2009 - Black",
+   "category": "naked-and-street-bikes",
+   "make": "HONDA",
+   "model": "CB1000R",
+   "year": 2009,
+   "km": "36,128",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Sc exhaust"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/1025202518421868fd1a0adb8e5.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/1025202518421868fd1a0adb8e5.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518413168fd19dbb7184.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518405368fd19b5115a0.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518401168fd198bcd82c.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518393168fd1963c461f.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518365868fd18ca725be.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518373468fd18eee7b7b.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518381868fd191a6778f.jpg",
+    "https://assets.wuiltweb.com/233457/1025202518385468fd193eafc5c.jpg"
+   ]
+  },
+  {
+   "slug": "honda-monkey-125cc-white-2021",
+   "source": "honda-monkey-125cc-white-2021",
+   "name": "Honda Monkey 125cc White - 2021",
+   "category": "naked-and-street-bikes",
+   "make": "HONDA",
+   "model": "MONKEY",
+   "year": 2021,
+   "km": "143",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/01202026083226696f3d9a272a5.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/01202026083226696f3d9a272a5.jpg",
+    "https://assets.wuiltweb.com/233457/01202026083158696f3d7eecc47.jpg",
+    "https://assets.wuiltweb.com/233457/01202026083135696f3d6796464.jpg",
+    "https://assets.wuiltweb.com/233457/01202026083112696f3d5035cb8.jpg",
+    "https://assets.wuiltweb.com/233457/01202026083044696f3d34e6137.jpg",
+    "https://assets.wuiltweb.com/233457/01202026083025696f3d216b65f.jpg",
+    "https://assets.wuiltweb.com/233457/01202026082957696f3d05853a1.jpg",
+    "https://assets.wuiltweb.com/233457/01202026082929696f3ce95ef81.jpg"
+   ]
+  },
+  {
+   "slug": "suzuki-gt-1983-green",
+   "source": "suzuki-gt-1983-green",
+   "name": "Suzuki GT 1983 - Green",
+   "category": "naked-and-street-bikes",
+   "make": "SUZUKI",
+   "model": "GT",
+   "year": 1983,
+   "km": "6244",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/070220260835286a4622d01b4ec.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/070220260835286a4622d01b4ec.jpg",
+    "https://assets.wuiltweb.com/233457/070220260834566a4622b014a88.jpg",
+    "https://assets.wuiltweb.com/233457/070220260834316a46229774130.jpg",
+    "https://assets.wuiltweb.com/233457/070220260833326a46225c9980a.jpg",
+    "https://assets.wuiltweb.com/233457/070220260832426a46222a3e6d7.jpg",
+    "https://assets.wuiltweb.com/233457/070220260831536a4621f9c9670.jpg",
+    "https://assets.wuiltweb.com/233457/070220260831246a4621dcad50c.jpg",
+    "https://assets.wuiltweb.com/233457/070220260830576a4621c140a26.jpg"
+   ]
+  },
+  {
+   "slug": "kawasaki-z1000-2017-green-black",
+   "source": "kawasaki-z1000-2017-green-black",
+   "name": "Kawasaki Z1000 2017 - Green & black",
+   "category": "naked-and-street-bikes",
+   "make": "KAWASAKI",
+   "model": "Z1000",
+   "year": 2017,
+   "km": "18248",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100620261152146ac4e0ee06b7e.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100620261152146ac4e0ee06b7e.webp",
+    "https://assets.wuiltweb.com/233457/100620261151316ac4e0c304ed0.webp",
+    "https://assets.wuiltweb.com/233457/100620261151026ac4e0a690fda.webp",
+    "https://assets.wuiltweb.com/233457/100620261150066ac4e06e07d68.webp",
+    "https://assets.wuiltweb.com/233457/100620261149376ac4e05199c67.webp",
+    "https://assets.wuiltweb.com/233457/100620261149106ac4e036375bc.webp",
+    "https://assets.wuiltweb.com/233457/100620261148126ac4dffc90bec.webp",
+    "https://assets.wuiltweb.com/233457/100620261147446ac4dfe079c22.webp",
+    "https://assets.wuiltweb.com/233457/100620261143196ac4ded7b100a.webp"
+   ]
+  },
+  {
+   "slug": "h2-kawasaki-ninja-2015-white",
+   "source": "h2-kawasaki-ninja-2015-white",
+   "name": "H2 Kawasaki Ninja 2015 - White",
+   "category": "sports-bikes",
+   "make": "KAWASAKI",
+   "model": "H2",
+   "year": 2015,
+   "km": "15237",
+   "specs": {
+    "COLOR": "WHITE"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Full SYSTEM EXHAUST BROCK&rsquo;S",
+    "*CARBON FIBER SIDE COWL",
+    "*FRONT STRAP BROCKS",
+    "*AIR FILTER SPRINT F185",
+    "*AFTER MARKET WINDSHIELD SCREEN",
+    "ECU REFLASH & TUNE"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/01182026123205696cd2c5d282f.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/01182026123205696cd2c5d282f.jpg",
+    "https://assets.wuiltweb.com/233457/01182026123134696cd2a697e3b.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122426696cd0fa864d9.jpg",
+    "https://assets.wuiltweb.com/233457/01182026123026696cd26288284.jpg",
+    "https://assets.wuiltweb.com/233457/01182026123003696cd24b05d55.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122939696cd233a5700.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122914696cd21a68416.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122827696cd1eb7e93c.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122751696cd1c7b9a24.jpg",
+    "https://assets.wuiltweb.com/233457/01182026122718696cd1a6e8a0d.jpg"
+   ]
+  },
+  {
+   "slug": "bmw-s1000rr-hp4-2013-white-and-blue",
+   "source": "bmw-s1000rr-hp4-2013-white&blue",
+   "name": "BMW S1000RR HP4 2013 - White & blue",
+   "category": "sports-bikes",
+   "make": "BMW",
+   "model": "S1000RR HP4",
+   "year": 2013,
+   "km": "43.343",
+   "specs": {
+    "COLOR": "WHITE&BLUE"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "CARBON FIBER FRONT FENDER",
+    "CARBON FIBER SIDE TANK PANELS"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/102320241035146718d1625cee3.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/102320241035146718d1625cee3.jpg",
+    "https://assets.wuiltweb.com/233457/102320241034546718d14e0134e.jpg",
+    "https://assets.wuiltweb.com/233457/102320241034336718d1396ac31.jpg",
+    "https://assets.wuiltweb.com/233457/102320241034026718d11a0a0e8.jpg",
+    "https://assets.wuiltweb.com/233457/102320241033416718d10531779.jpg",
+    "https://assets.wuiltweb.com/233457/102320241030576718d06107723.jpg",
+    "https://assets.wuiltweb.com/233457/102320241030356718d04bd3c04.jpg",
+    "https://assets.wuiltweb.com/233457/102320241030056718d02d252d9.jpg",
+    "https://assets.wuiltweb.com/233457/102320241029446718d018c1905.jpg"
+   ]
+  },
+  {
+   "slug": "suzuki-hayabusa-2023-black",
+   "source": "suzuki-hayabusa-2023-black",
+   "name": "Suzuki Hayabusa 2023 - Black",
+   "category": "sports-bikes",
+   "make": "SUZUKI",
+   "model": "HAYABUSA",
+   "year": 2023,
+   "specs": {
+    "MILE": "487"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "BROCKS PENTA CARBON EXHAUST",
+    "R&G SLIDERS",
+    "LOWERING KIT"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/01212026171327697109378e65b.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/01212026171327697109378e65b.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171607697109d797eb9.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171543697109bfcf2fb.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171516697109a4c41f6.jpg",
+    "https://assets.wuiltweb.com/233457/012120261714536971098d286f6.jpg",
+    "https://assets.wuiltweb.com/233457/0121202617135969710957d64bf.jpg",
+    "https://assets.wuiltweb.com/233457/012120261712596971091b8fbce.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171229697108fdbb9b2.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171200697108e0a082a.jpg",
+    "https://assets.wuiltweb.com/233457/01212026171128697108c0c298a.jpg"
+   ]
+  },
+  {
+   "slug": "bmw-m1000rr-black-and-red-and-blue-2024",
+   "source": "bmw-m1000rr-black&red&blue-2024",
+   "name": "BMW M1000RR Black & red & blue - 2024",
+   "category": "sports-bikes",
+   "make": "BMW",
+   "model": "M1000RR",
+   "year": 2024,
+   "km": "1204",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Full Carbon Fiber Fairings",
+    "* Carbon Fiber Front Fender",
+    "* Carbon Fiber Winglets (Aero Kit)",
+    "* Aftermarket Titanium Exhaust System (looks like race mid-pipe setup)",
+    "* Short / Tail Tidy License Plate Holder",
+    "* Tinted / Smoked Windscreen",
+    "* Aftermarket Brake & Clutch Levers",
+    "* Race Slick Tires",
+    "* Carbon Fiber Belly Pan",
+    "* Custom Racing Livery / Graphics",
+    "* Frame Sliders (Crash Protection)",
+    "* Lightweight Racing Mirrors",
+    "* Upgraded Front Brake Cooling Ducts (Carbon)"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/08062025143811689368d36479c.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/08062025143811689368d36479c.jpg",
+    "https://assets.wuiltweb.com/233457/08062025143743689368b728828.jpg",
+    "https://assets.wuiltweb.com/233457/080620251437146893689a2f703.jpg",
+    "https://assets.wuiltweb.com/233457/080620251436426893687acaebb.jpg",
+    "https://assets.wuiltweb.com/233457/0806202514362368936867bd5b1.jpg",
+    "https://assets.wuiltweb.com/233457/080620251435576893684dea599.jpg",
+    "https://assets.wuiltweb.com/233457/08062025143528689368303be6f.jpg",
+    "https://assets.wuiltweb.com/233457/080620251435066893681aa0e6d.jpg",
+    "https://assets.wuiltweb.com/233457/080620251434446893680433807.jpg",
+    "https://assets.wuiltweb.com/233457/08062025143420689367ec6e6a2.jpg",
+    "https://assets.wuiltweb.com/233457/08062025143356689367d4dba8b.jpg",
+    "https://assets.wuiltweb.com/233457/08062025143333689367bd70f95.jpg"
+   ]
+  },
+  {
+   "slug": "yamaha-r1m-2015-silver",
+   "source": "yamaha-r1m-2015-silver",
+   "name": "Yamaha R1M 2015 - Silver",
+   "category": "sports-bikes",
+   "make": "YAMAHA",
+   "model": "R1M",
+   "year": 2015,
+   "km": "9.532",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "AKRAPOVIC CARBON FIBER EXHAUST",
+    "LOWERING KIT"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/01172026141733696b99fd2ba98.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/01172026141733696b99fd2ba98.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141710696b99e6f2140.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141630696b99be2ee54.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141518696b99764eb4a.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141423696b993f624b8.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141346696b991a282e7.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141301696b98ede9a38.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141134696b9896f2d2b.jpg",
+    "https://assets.wuiltweb.com/233457/01172026141058696b9872b7c64.jpg"
+   ]
+  },
+  {
+   "slug": "bmw-s1000rr-2020-blue-white",
+   "source": "bmw-s1000rr-2020-blue-white",
+   "name": "BMW S1000RR 2020 - Blue & white",
+   "category": "sports-bikes",
+   "make": "BMW",
+   "model": "S1000RR",
+   "year": 2020,
+   "km": "14.676",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Akrapovič Exhaust Titanium System",
+    "Carbon Fiber Front Windshield",
+    "Carbon Fiber Front Fender",
+    "Aftermarket Rearsets",
+    "Racing Decal Kit",
+    "Tank Grip Pads",
+    "R&G Sliders"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/0418202616060869e3abf0a333c.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/0418202616060869e3abf0a333c.jpg",
+    "https://assets.wuiltweb.com/233457/0418202616052069e3abc041764.jpg",
+    "https://assets.wuiltweb.com/233457/0418202616045069e3aba26c3cd.jpg",
+    "https://assets.wuiltweb.com/233457/0418202616041969e3ab837ce34.jpg",
+    "https://assets.wuiltweb.com/233457/0418202616010469e3aac072311.jpg",
+    "https://assets.wuiltweb.com/233457/0418202616013969e3aae345b09.jpg",
+    "https://assets.wuiltweb.com/233457/0418202615581169e3aa1381ad2.jpg",
+    "https://assets.wuiltweb.com/233457/0314202620394169b5c78dd869b.jpg",
+    "https://assets.wuiltweb.com/233457/0418202615574169e3a9f5b2dac.jpg"
+   ]
+  },
+  {
+   "slug": "honda-cbr250-1989-black",
+   "source": "honda-cbr250-1989-black",
+   "name": "Honda CBR250 1989 - Black",
+   "category": "sports-bikes",
+   "make": "HONDA",
+   "model": "CBR250",
+   "year": 1989,
+   "km": "26711",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/062820260949516a40ee3fd51c2.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/062820260949516a40ee3fd51c2.jpg",
+    "https://assets.wuiltweb.com/233457/062820260950306a40ee66e7a0f.jpg",
+    "https://assets.wuiltweb.com/233457/062820260950566a40ee80263d3.jpg",
+    "https://assets.wuiltweb.com/233457/062820260951296a40eea166895.jpg",
+    "https://assets.wuiltweb.com/233457/062820260951476a40eeb35726c.jpg",
+    "https://assets.wuiltweb.com/233457/062820260955126a40ef80a97bf.jpg",
+    "https://assets.wuiltweb.com/233457/062820260952386a40eee677923.jpg",
+    "https://assets.wuiltweb.com/233457/062820260954456a40ef65472f7.jpg"
+   ]
+  },
+  {
+   "slug": "yamaha-r1m-2018-blue-silver",
+   "source": "yamaha-r1m-2018-blue-silver",
+   "name": "Yamaha R1M 2018 - Blue & silver",
+   "category": "sports-bikes",
+   "make": "YAMAHA",
+   "model": "R1M",
+   "year": 2018,
+   "km": "16253",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Akrapovič Carbon Exhaust System",
+    "Full Carbon Fiber Fairing Kit",
+    "Dark/Tinted Racing Windscreen",
+    "Sliders",
+    "Solo Seat Cowl",
+    "Brembo Brake Calipers"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/070220261228346a465972c68bf.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/070220261228346a465972c68bf.jpg",
+    "https://assets.wuiltweb.com/233457/070220261225226a4658b2cb74b.jpg",
+    "https://assets.wuiltweb.com/233457/070220261227456a4659410dbb0.jpg",
+    "https://assets.wuiltweb.com/233457/070220261227196a465927637b3.jpg",
+    "https://assets.wuiltweb.com/233457/070220261226586a465912b7599.jpg",
+    "https://assets.wuiltweb.com/233457/070220261226386a4658fe6bfe7.jpg",
+    "https://assets.wuiltweb.com/233457/070220261226096a4658e13f94d.jpg",
+    "https://assets.wuiltweb.com/233457/070220261225486a4658cc9d247.jpg",
+    "https://assets.wuiltweb.com/233457/070220261224556a465897d2cef.jpg",
+    "https://assets.wuiltweb.com/233457/070220261224326a4658806e4e6.jpg"
+   ]
+  },
+  {
+   "slug": "suzuki-hayabusa-2019-gray",
+   "source": "suzuki-hayabusa-2019-gray",
+   "name": "Suzuki Hayabusa 2019 - Gray",
+   "category": "sports-bikes",
+   "make": "SUZUKI",
+   "model": "HAYABUSA",
+   "year": 2019,
+   "specs": {
+    "MILE": "10004"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/081320261159596a7db1bf2a61d.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/081320261159596a7db1bf2a61d.webp",
+    "https://assets.wuiltweb.com/233457/081320261159066a7db18a79be3.webp",
+    "https://assets.wuiltweb.com/233457/081320261153436a7db047b2958.webp",
+    "https://assets.wuiltweb.com/233457/081320261152486a7db010d3dbf.webp",
+    "https://assets.wuiltweb.com/233457/081320261152106a7dafea97f1c.webp",
+    "https://assets.wuiltweb.com/233457/081320261151306a7dafc29a954.webp",
+    "https://assets.wuiltweb.com/233457/081320261150526a7daf9c195c1.webp",
+    "https://assets.wuiltweb.com/233457/081320261150186a7daf7a4e889.webp",
+    "https://assets.wuiltweb.com/233457/081320261146396a7dae9f19279.webp"
+   ]
+  },
+  {
+   "slug": "bmw-s1000rr-2023-black",
+   "source": "bmw-s1000rr-2023-black",
+   "name": "BMW S1000RR 2023 - Black",
+   "category": "sports-bikes",
+   "make": "BMW",
+   "model": "S1000RR",
+   "year": 2023,
+   "km": "1654",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090720261555516a9ede8768d67.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090720261555516a9ede8768d67.webp",
+    "https://assets.wuiltweb.com/233457/090720261555056a9ede59bd54f.webp",
+    "https://assets.wuiltweb.com/233457/090720261554216a9ede2d0b749.webp",
+    "https://assets.wuiltweb.com/233457/090720261553376a9ede0154023.webp",
+    "https://assets.wuiltweb.com/233457/090720261552556a9eddd73fe40.webp",
+    "https://assets.wuiltweb.com/233457/090720261552136a9eddadbef53.webp",
+    "https://assets.wuiltweb.com/233457/090720261551356a9edd878edc6.webp",
+    "https://assets.wuiltweb.com/233457/090720261550566a9edd602af0c.webp",
+    "https://assets.wuiltweb.com/233457/090720261550146a9edd365f8f5.webp",
+    "https://assets.wuiltweb.com/233457/090720261549346a9edd0e9e6a9.webp",
+    "https://assets.wuiltweb.com/233457/090720261548546a9edce6e3a58.webp",
+    "https://assets.wuiltweb.com/233457/090720261544156a9edbcf84b05.webp"
+   ]
+  },
+  {
+   "slug": "kawasaki-zx6r-2026-green",
+   "source": "kawasaki-zx6r-2026-green",
+   "name": "Kawasaki ZX6R 2026 - Green",
+   "category": "sports-bikes",
+   "make": "KAWASAKI",
+   "model": "ZX6R",
+   "year": 2026,
+   "km": "1839",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100320261610086ac128e09d471.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100320261610086ac128e09d471.webp",
+    "https://assets.wuiltweb.com/233457/100320261609206ac128b0d3698.webp",
+    "https://assets.wuiltweb.com/233457/100320261608436ac1288b4dd7d.webp",
+    "https://assets.wuiltweb.com/233457/100320261607196ac1283716523.webp",
+    "https://assets.wuiltweb.com/233457/100320261608026ac12862e7cf9.webp",
+    "https://assets.wuiltweb.com/233457/100320261605586ac127e65d661.webp",
+    "https://assets.wuiltweb.com/233457/100320261604126ac1277cf2dc3.webp",
+    "https://assets.wuiltweb.com/233457/100320261559536ac12679e83ad.webp",
+    "https://assets.wuiltweb.com/233457/100320261558326ac12628dd13c.webp"
+   ]
+  },
+  {
+   "slug": "honda-cbr600rr-2007-blue",
+   "source": "honda-cbr600rr-2007-blue",
+   "name": "Honda CBR600RR 2007 - Blue",
+   "category": "sports-bikes",
+   "make": "HONDA",
+   "model": "CBR600RR",
+   "year": 2007,
+   "km": "38390",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100620261406516ac5007b24590.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100620261406516ac5007b24590.webp",
+    "https://assets.wuiltweb.com/233457/100620261406116ac50053af215.webp",
+    "https://assets.wuiltweb.com/233457/100620261405366ac5003019695.webp",
+    "https://assets.wuiltweb.com/233457/100620261404566ac50008430ad.webp",
+    "https://assets.wuiltweb.com/233457/100620261404206ac4ffe488bc6.webp",
+    "https://assets.wuiltweb.com/233457/100620261403406ac4ffbce26c4.webp",
+    "https://assets.wuiltweb.com/233457/100620261402266ac4ff722ce04.webp",
+    "https://assets.wuiltweb.com/233457/100620261359416ac4fecd7919d.webp"
+   ]
+  },
+  {
+   "slug": "kawasaki-zx10r-2017-white-carbon",
+   "source": "kawasaki-zx10r-2017-white-carbon",
+   "name": "Kawasaki ZX10R 2017 - White & carbon",
+   "category": "sports-bikes",
+   "make": "KAWASAKI",
+   "model": "ZX10R",
+   "year": 2017,
+   "km": "28155",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/110420261324286aeb320c07f0f.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/110420261324286aeb320c07f0f.webp",
+    "https://assets.wuiltweb.com/233457/110420261323486aeb31e464a88.webp",
+    "https://assets.wuiltweb.com/233457/110420261323126aeb31c003f2c.webp",
+    "https://assets.wuiltweb.com/233457/110420261322316aeb31979047e.webp",
+    "https://assets.wuiltweb.com/233457/110420261321516aeb316fc5af7.webp",
+    "https://assets.wuiltweb.com/233457/110420261321146aeb314a7b326.webp",
+    "https://assets.wuiltweb.com/233457/110420261320356aeb3123f0d4f.webp",
+    "https://assets.wuiltweb.com/233457/110420261318396aeb30af28b12.webp",
+    "https://assets.wuiltweb.com/233457/110420261319176aeb30d5ccf66.webp"
+   ]
+  },
+  {
+   "slug": "qj-motor-srv-350-2026-off-white",
+   "source": "qj-motor-srv-350-2026-off-white",
+   "name": "QJ Motor SRV 350 2026 - Off White",
+   "category": "cruising-bikes",
+   "make": "QJ MOTOR",
+   "model": "SRV 350",
+   "year": 2026,
+   "km": "00",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/060820261352166a26c91091b31.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/060820261352166a26c91091b31.jpg",
+    "https://assets.wuiltweb.com/233457/060820261351506a26c8f67cc75.jpg",
+    "https://assets.wuiltweb.com/233457/060820261351086a26c8cc6718d.jpg",
+    "https://assets.wuiltweb.com/233457/060820261350376a26c8ad4c8f3.jpg",
+    "https://assets.wuiltweb.com/233457/060820261349176a26c85dcbf56.jpg",
+    "https://assets.wuiltweb.com/233457/060820261348536a26c8454e370.jpg",
+    "https://assets.wuiltweb.com/233457/060820261348036a26c813c39d9.jpg",
+    "https://assets.wuiltweb.com/233457/060820261347366a26c7f88f628.jpg",
+    "https://assets.wuiltweb.com/233457/060820261346586a26c7d27a733.jpg"
+   ]
+  },
+  {
+   "slug": "honda-rebel-2024-blue",
+   "source": "honda-rebel-2024-blue",
+   "name": "Honda Rebel 2024 - Blue",
+   "category": "cruising-bikes",
+   "make": "HONDA",
+   "model": "REBEL",
+   "year": 2024,
+   "specs": {
+    "MILE": "1103"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "BACK REST"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/090820261619026aa03576bd2d5.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090820261619026aa03576bd2d5.webp",
+    "https://assets.wuiltweb.com/233457/090820261618336aa0355925bb1.webp",
+    "https://assets.wuiltweb.com/233457/090820261618036aa0353b378df.webp",
+    "https://assets.wuiltweb.com/233457/090820261617326aa0351cc9cc9.webp",
+    "https://assets.wuiltweb.com/233457/061320261027076a2d307b82d0a.jpg",
+    "https://assets.wuiltweb.com/233457/090820261612056aa033d5cf958.webp",
+    "https://assets.wuiltweb.com/233457/090820261617036aa034ffe09bb.webp",
+    "https://assets.wuiltweb.com/233457/090820261615336aa034a5595f8.webp"
+   ]
+  },
+  {
+   "slug": "honda-vtx1300-2008-yellow",
+   "source": "honda-vtx1300-2008-yellow",
+   "name": "Honda VTX1300 2008 - Yellow",
+   "category": "cruising-bikes",
+   "make": "HONDA",
+   "model": "VTX1300",
+   "year": 2008,
+   "km": "38574",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "BAT WING",
+    "SEAT AFTER MARKET"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/062420261117536a3bbce1e0aa8.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/062420261117536a3bbce1e0aa8.jpg",
+    "https://assets.wuiltweb.com/233457/062420261117156a3bbcbbe9b9a.jpg",
+    "https://assets.wuiltweb.com/233457/062420261116416a3bbc99b27a1.jpg",
+    "https://assets.wuiltweb.com/233457/062420261116036a3bbc7335f55.jpg",
+    "https://assets.wuiltweb.com/233457/062420261110206a3bbb1ca7fab.jpg",
+    "https://assets.wuiltweb.com/233457/062420261109426a3bbaf63d88e.jpg",
+    "https://assets.wuiltweb.com/233457/062420261109126a3bbad8effd2.jpg",
+    "https://assets.wuiltweb.com/233457/062420261108306a3bbaae5abdc.jpg",
+    "https://assets.wuiltweb.com/233457/062420261107276a3bba6f6824d.jpg"
+   ]
+  },
+  {
+   "slug": "harley-davidson-iron-2020-silver",
+   "source": "harley-davidson-iron-2020-silver",
+   "name": "Harley Davidson Iron 1200 2020 - Silver",
+   "category": "cruising-bikes",
+   "make": "HARLEY DAVIDSON",
+   "model": "IRON 1200",
+   "year": 2020,
+   "specs": {
+    "MILE": "4676"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/071620260953316a58aa1b6f64f.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/071620260953316a58aa1b6f64f.webp",
+    "https://assets.wuiltweb.com/233457/090720261209156a9ea96b3b791.webp",
+    "https://assets.wuiltweb.com/233457/071820260805546a5b33e261d15.webp",
+    "https://assets.wuiltweb.com/233457/071820260805276a5b33c700789.webp",
+    "https://assets.wuiltweb.com/233457/071820260804596a5b33abeda99.webp",
+    "https://assets.wuiltweb.com/233457/071820260803576a5b336d62c2a.webp",
+    "https://assets.wuiltweb.com/233457/071820260802216a5b330dcf86e.webp",
+    "https://assets.wuiltweb.com/233457/071620260954236a58aa4f3de52.webp",
+    "https://assets.wuiltweb.com/233457/090720261208426a9ea94a1454c.webp"
+   ]
+  },
+  {
+   "slug": "benda-chinchilla-2026-black",
+   "source": "benda-chinchilla-2026-black",
+   "name": "Benda - chinchilla - 2026 - black",
+   "category": "cruising-bikes",
+   "make": "BENDA",
+   "model": "CHINCHILLA",
+   "year": 2026,
+   "km": "ZERO",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/072320261509436a622eb70500a.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/072320261509436a622eb70500a.webp",
+    "https://assets.wuiltweb.com/233457/072320261510046a622ecc554d8.webp",
+    "https://assets.wuiltweb.com/233457/072320261509166a622e9c5a0d7.webp",
+    "https://assets.wuiltweb.com/233457/072320261508476a622e7f313dc.webp",
+    "https://assets.wuiltweb.com/233457/072320261507166a622e244d910.webp",
+    "https://assets.wuiltweb.com/233457/072320261506316a622df7b784c.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-road-glide-2024-blue",
+   "source": "harley-davidson-road-glide-2024-blue",
+   "name": "Harley Davidson Road Glide 2024 - Blue",
+   "category": "cruising-bikes",
+   "make": "HARLEY DAVIDSON",
+   "model": "ROAD GLIDE",
+   "year": 2024,
+   "specs": {
+    "MILE": "4297"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090520260955276a9be70feb2d6.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090520260955276a9be70feb2d6.webp",
+    "https://assets.wuiltweb.com/233457/090520260954556a9be6ef0c3a3.webp",
+    "https://assets.wuiltweb.com/233457/090520260954206a9be6ccbcad7.webp",
+    "https://assets.wuiltweb.com/233457/090520260953406a9be6a4ceacb.webp",
+    "https://assets.wuiltweb.com/233457/090520260953086a9be684e9768.webp",
+    "https://assets.wuiltweb.com/233457/090520260952326a9be6609c1dc.webp",
+    "https://assets.wuiltweb.com/233457/090520260952006a9be6405d55d.webp",
+    "https://assets.wuiltweb.com/233457/090520260951186a9be616a6490.webp",
+    "https://assets.wuiltweb.com/233457/090520260950426a9be5f257323.webp",
+    "https://assets.wuiltweb.com/233457/090520260947066a9be51a6ffdf.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-rood-king-2020-brown",
+   "source": "harley-davidson-rood-king-2020-brown",
+   "name": "Harley Davidson Rood King 2020 - Brown",
+   "category": "cruising-bikes",
+   "make": "HARLEY",
+   "year": 2020,
+   "specs": {},
+   "phones": [],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090620260927116a9d31ef920bd.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090620260927116a9d31ef920bd.webp",
+    "https://assets.wuiltweb.com/233457/090620260926336a9d31c9456b1.webp",
+    "https://assets.wuiltweb.com/233457/090620260925546a9d31a26b007.webp",
+    "https://assets.wuiltweb.com/233457/090620260925146a9d317af25b9.webp",
+    "https://assets.wuiltweb.com/233457/090620260924326a9d3150b0c50.webp",
+    "https://assets.wuiltweb.com/233457/090620260923116a9d30ffb4c7e.webp",
+    "https://assets.wuiltweb.com/233457/090620260922326a9d30d83230e.webp",
+    "https://assets.wuiltweb.com/233457/090620260921526a9d30b004d14.webp",
+    "https://assets.wuiltweb.com/233457/090620260921146a9d308a67031.webp",
+    "https://assets.wuiltweb.com/233457/090620260920366a9d306454791.webp",
+    "https://assets.wuiltweb.com/233457/090620260917416a9d2fb5af0d7.webp",
+    "https://assets.wuiltweb.com/233457/090620260918256a9d2fe1ed776.webp",
+    "https://assets.wuiltweb.com/233457/090620260915156a9d2f236497d.webp",
+    "https://assets.wuiltweb.com/233457/090620260914476a9d2f07003ba.webp"
+   ]
+  },
+  {
+   "slug": "yamaha-raider-2009-silver",
+   "source": "yamaha-raider-2009-silver",
+   "name": "Yamaha Raider 2009 - Silver",
+   "category": "cruising-bikes",
+   "make": "YAMAHA",
+   "model": "RAIDER",
+   "year": 2009,
+   "specs": {
+    "MILE": "41174"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Mustang seats",
+    "Cobra exhaust",
+    "Backrest",
+    "Custom grips",
+    "Phone holder"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/090620261444536a9d7c658b3da.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090620261444536a9d7c658b3da.webp",
+    "https://assets.wuiltweb.com/233457/090620261438256a9d7ae113018.webp",
+    "https://assets.wuiltweb.com/233457/090620261437576a9d7ac51c3be.webp",
+    "https://assets.wuiltweb.com/233457/090620261436596a9d7a8bdddaa.webp",
+    "https://assets.wuiltweb.com/233457/090620261436316a9d7a6fe9088.webp",
+    "https://assets.wuiltweb.com/233457/090620261431376a9d79494d72d.webp",
+    "https://assets.wuiltweb.com/233457/090620261433566a9d79d4eacc1.webp"
+   ]
+  },
+  {
+   "slug": "indian-super-scout-2025-black",
+   "source": "indian-super-scout-2025-black",
+   "name": "Indian Super Scout 2025 - Black",
+   "category": "cruising-bikes",
+   "make": "INDIAN",
+   "model": "SUPER SCOUT",
+   "year": 2025,
+   "specs": {
+    "MILE": "1150"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090720260817346a9e731ec4b15.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090720260817346a9e731ec4b15.webp",
+    "https://assets.wuiltweb.com/233457/090720260816526a9e72f4d73dd.webp",
+    "https://assets.wuiltweb.com/233457/090720260816126a9e72cccfcc2.webp",
+    "https://assets.wuiltweb.com/233457/090720260815326a9e72a4da161.webp",
+    "https://assets.wuiltweb.com/233457/090720260814536a9e727d2761f.webp",
+    "https://assets.wuiltweb.com/233457/090720260814136a9e72552ca2a.webp",
+    "https://assets.wuiltweb.com/233457/090720260813336a9e722d88c76.webp",
+    "https://assets.wuiltweb.com/233457/090720260812546a9e720620030.webp",
+    "https://assets.wuiltweb.com/233457/090720260812166a9e71e0b9a53.webp",
+    "https://assets.wuiltweb.com/233457/090720260810586a9e7192c46cb.webp",
+    "https://assets.wuiltweb.com/233457/090720260810226a9e716e7e84f.webp",
+    "https://assets.wuiltweb.com/233457/090720260806496a9e7099bd288.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-street-bob-2022-red",
+   "source": "harley-davidson-street-bob-2022-red",
+   "name": "Harley Davidson Street Bob 2022 - Red",
+   "category": "cruising-bikes",
+   "make": "HARLEY DAVIDSON",
+   "model": "STREET BOB",
+   "year": 2022,
+   "km": "4344",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/091520261109566aa92784b3335.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/091520261109566aa92784b3335.webp",
+    "https://assets.wuiltweb.com/233457/091520261109206aa927602eef5.webp",
+    "https://assets.wuiltweb.com/233457/091520261108416aa927398f6e6.webp",
+    "https://assets.wuiltweb.com/233457/091520261108046aa92714063c1.webp",
+    "https://assets.wuiltweb.com/233457/091520261107256aa926edd71a9.webp",
+    "https://assets.wuiltweb.com/233457/091520261106576aa926d11ccc3.webp",
+    "https://assets.wuiltweb.com/233457/091520261106296aa926b5422ad.webp",
+    "https://assets.wuiltweb.com/233457/091520261105596aa92697f2c4c.webp",
+    "https://assets.wuiltweb.com/233457/091520261101196aa9257fae98c.webp"
+   ]
+  },
+  {
+   "slug": "indian-road-master-dark-horse-2024-red",
+   "source": "indian-road-master-dark-horse-2024-red",
+   "name": "Indian Road - master Dark Horse 2024 - Red",
+   "category": "cruising-bikes",
+   "make": "INDIAN",
+   "model": "ROAD-MASTER DARK HORSE",
+   "year": 2024,
+   "specs": {
+    "MILE": "201"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/092620260946236ab7946f6decb.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/092620260946236ab7946f6decb.webp",
+    "https://assets.wuiltweb.com/233457/092620260945436ab79447a8bea.webp",
+    "https://assets.wuiltweb.com/233457/092620260945076ab79423e832c.webp",
+    "https://assets.wuiltweb.com/233457/092620260944316ab793ff05519.webp",
+    "https://assets.wuiltweb.com/233457/092620260943526ab793d8c1126.webp",
+    "https://assets.wuiltweb.com/233457/092620260943166ab793b4999cd.webp",
+    "https://assets.wuiltweb.com/233457/092620260942396ab7938fb8be1.webp",
+    "https://assets.wuiltweb.com/233457/092620260941186ab7933e65249.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-sporster-s-2023-dark-gray",
+   "source": "harley-davidson-sporster-s-2023-dark-gray",
+   "name": "Harley Davidson Sporster S 2023 - Dark Gray",
+   "category": "cruising-bikes",
+   "make": "HARLEY DAVIDSON",
+   "model": "SPORSTER S",
+   "year": 2023,
+   "specs": {
+    "MILE": "10693"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100320260804356ac0b7139df66.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100320260804356ac0b7139df66.webp",
+    "https://assets.wuiltweb.com/233457/092820260933426aba347624d36.webp",
+    "https://assets.wuiltweb.com/233457/092820260930136aba33a5a20ed.webp",
+    "https://assets.wuiltweb.com/233457/092820260933026aba344ea2a47.webp",
+    "https://assets.wuiltweb.com/233457/100320260803136ac0b6c1b9fff.webp",
+    "https://assets.wuiltweb.com/233457/092720261556576ab93cc98acf7.webp",
+    "https://assets.wuiltweb.com/233457/092720261551296ab93b819fbd0.webp"
+   ]
+  },
+  {
+   "slug": "indian-chieftain-2023-black",
+   "source": "indian-chieftain-2023-black",
+   "name": "Indian Chieftain 2023 - Black",
+   "category": "cruising-bikes",
+   "make": "INDIAN",
+   "model": "CHIEFTAIN",
+   "year": 2023,
+   "km": "15646",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Front windshield",
+    "hard side saddlebags",
+    "dual aftermarket exhaust",
+    "floorboards",
+    "engine guards",
+    "upgraded mirrors and rear indicators",
+    "plus handlebar"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/100320261840206ac14c144ec18.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100320261840206ac14c144ec18.webp",
+    "https://assets.wuiltweb.com/233457/100420260724006ac1ff1098c47.webp",
+    "https://assets.wuiltweb.com/233457/100320261835276ac14aef54a63.webp",
+    "https://assets.wuiltweb.com/233457/100320261833116ac14a67b2633.webp",
+    "https://assets.wuiltweb.com/233457/100320261914136ac1540507bfa.webp",
+    "https://assets.wuiltweb.com/233457/100320261913436ac153e7e76c6.webp",
+    "https://assets.wuiltweb.com/233457/100320261911216ac153591213f.webp",
+    "https://assets.wuiltweb.com/233457/100320261846506ac14d9aa019d.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-rood-king-2018-black",
+   "source": "harley-davidson-rood-king-2018-black",
+   "name": "Harley Davidson Rood King 2018 - Black",
+   "category": "cruising-bikes",
+   "make": "HARLEY DAVIDSON",
+   "model": "ROOD KING",
+   "year": 2018,
+   "specs": {
+    "MILE": "42096"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/101820261529006ad4e5bc68a3d.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/101820261529006ad4e5bc68a3d.webp",
+    "https://assets.wuiltweb.com/233457/101820261528316ad4e59f4013a.webp",
+    "https://assets.wuiltweb.com/233457/101820261528016ad4e581c41e5.webp",
+    "https://assets.wuiltweb.com/233457/101820261527326ad4e56438b2e.webp",
+    "https://assets.wuiltweb.com/233457/101820261527036ad4e547acb1c.webp",
+    "https://assets.wuiltweb.com/233457/101820261526046ad4e50c4c7d3.webp",
+    "https://assets.wuiltweb.com/233457/101820261523096ad4e45d9193e.webp",
+    "https://assets.wuiltweb.com/233457/101820261526346ad4e52a3b29a.webp"
+   ]
+  },
+  {
+   "slug": "indian-chieftain-2016-silver",
+   "source": "indian-chieftain-2016-silver",
+   "name": "Indian Chieftain 2016 - Silver",
+   "category": "cruising-bikes",
+   "make": "INDIAN",
+   "model": "CHIEFTAIN",
+   "year": 2016,
+   "specs": {
+    "MILE": "8085"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Front windshield",
+    "engine guards",
+    "hard side saddlebags"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/101920260834446ad5d62446959.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/101920260834446ad5d62446959.webp",
+    "https://assets.wuiltweb.com/233457/101920260834036ad5d5fb42682.webp",
+    "https://assets.wuiltweb.com/233457/101920260833256ad5d5d506c72.webp",
+    "https://assets.wuiltweb.com/233457/101920260832446ad5d5ac9f59b.webp",
+    "https://assets.wuiltweb.com/233457/101920260832046ad5d584ac6d4.webp",
+    "https://assets.wuiltweb.com/233457/101920260831186ad5d55617eff.webp",
+    "https://assets.wuiltweb.com/233457/101920260829586ad5d506ac292.webp",
+    "https://assets.wuiltweb.com/233457/101920260830386ad5d52ec2bd1.webp",
+    "https://assets.wuiltweb.com/233457/101920260825446ad5d40843bee.webp"
+   ]
+  },
+  {
+   "slug": "honda-nc700-2012-red",
+   "source": "honda-nc700-2012-red",
+   "name": "Honda NC700 2012 - Red",
+   "category": "touring-adventure-bikes",
+   "make": "Honda",
+   "model": "NC 700",
+   "year": 2012,
+   "km": "44,139",
+   "specs": {
+    "COLOR": "Red"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/1025202511381468fcb6a656ed5.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/1025202511381468fcb6a656ed5.jpg",
+    "https://assets.wuiltweb.com/233457/1025202511373468fcb67ed318e.jpg",
+    "https://assets.wuiltweb.com/233457/1025202511361768fcb63161775.jpg",
+    "https://assets.wuiltweb.com/233457/1025202511353868fcb60a3b9ae.jpg",
+    "https://assets.wuiltweb.com/233457/1025202511350268fcb5e604798.jpg"
+   ]
+  },
+  {
+   "slug": "ktm-390-adventure-2024-black-orange",
+   "source": "ktm-390-adventure-2024-black-orange",
+   "name": "KTM 390 Adventure 2024 - Black & orange",
+   "category": "touring-adventure-bikes",
+   "make": "KTM",
+   "model": "KTM 390 ADVENTURE",
+   "year": 2024,
+   "km": "5231",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/091220260826176aa50ca9652f9.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/091220260826176aa50ca9652f9.webp",
+    "https://assets.wuiltweb.com/233457/091220260824446aa50c4cd54b2.webp",
+    "https://assets.wuiltweb.com/233457/091220260822206aa50bbc00455.webp",
+    "https://assets.wuiltweb.com/233457/091220260821246aa50b8441d7b.webp",
+    "https://assets.wuiltweb.com/233457/091220260820416aa50b5940e1b.webp",
+    "https://assets.wuiltweb.com/233457/091220260819586aa50b2e21808.webp",
+    "https://assets.wuiltweb.com/233457/091220260816116aa50a4b0e0b3.webp"
+   ]
+  },
+  {
+   "slug": "bmw-k-1600-b-2023-dark-night",
+   "source": "bmw-k-1600-b-2023-dark-night",
+   "name": "BMW K 1600 B 2023 - Dark Night",
+   "category": "touring-adventure-bikes",
+   "make": "BMW",
+   "model": "K 1600 B",
+   "year": 2023,
+   "km": "14547",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/102420260939406adc7cdc6151b.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/102420260939406adc7cdc6151b.webp",
+    "https://assets.wuiltweb.com/233457/102420260939036adc7cb713afa.webp",
+    "https://assets.wuiltweb.com/233457/102420260938246adc7c90c0a7e.webp",
+    "https://assets.wuiltweb.com/233457/102420260937456adc7c696f3ed.webp",
+    "https://assets.wuiltweb.com/233457/102420260937056adc7c41e4960.webp",
+    "https://assets.wuiltweb.com/233457/102420260936276adc7c1b6692a.webp",
+    "https://assets.wuiltweb.com/233457/102420260935086adc7bcc66d5c.webp",
+    "https://assets.wuiltweb.com/233457/102420260935506adc7bf61b733.webp",
+    "https://assets.wuiltweb.com/233457/102420260934286adc7ba45c099.webp",
+    "https://assets.wuiltweb.com/233457/102420260931016adc7ad5c1427.webp"
+   ]
+  },
+  {
+   "slug": "honda-goldwing-2006-gray",
+   "source": "honda-goldwing-2006-gray",
+   "name": "Honda Goldwing 2006 - Gray",
+   "category": "touring-adventure-bikes",
+   "make": "HONDA",
+   "model": "K 1600 B",
+   "year": 2006,
+   "specs": {
+    "MILE": "31367"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/110420261442306aeb4456bf1b2.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/110420261442306aeb4456bf1b2.webp",
+    "https://assets.wuiltweb.com/233457/110420261441526aeb44304bd9f.webp",
+    "https://assets.wuiltweb.com/233457/110420261441116aeb4407dff94.webp",
+    "https://assets.wuiltweb.com/233457/110420261439546aeb43baa4998.webp",
+    "https://assets.wuiltweb.com/233457/110420261439136aeb4391d83d4.webp",
+    "https://assets.wuiltweb.com/233457/110420261438356aeb436b872d1.webp",
+    "https://assets.wuiltweb.com/233457/110420261436376aeb42f5b434c.webp",
+    "https://assets.wuiltweb.com/233457/110420261437566aeb434484829.webp",
+    "https://assets.wuiltweb.com/233457/110420261437166aeb431c65e97.webp",
+    "https://assets.wuiltweb.com/233457/110420261435586aeb42ce91dbf.webp"
+   ]
+  },
+  {
+   "slug": "aero-city-coco-17-3000watt-black-electric-scooter",
+   "source": "aero-city-coco-17-3000watt-black-electric-scooter",
+   "name": "Aero City Coco 17 3000watt Black Electric Scooter",
+   "category": "scooters",
+   "make": "AERO",
+   "specs": {},
+   "phones": [],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/11062025155857690cc5c180976.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/11062025155857690cc5c180976.jpg",
+    "https://assets.wuiltweb.com/233457/0306202520410967ca086582386.jpg",
+    "https://assets.wuiltweb.com/233457/0306202520405267ca0854cd340.jpg",
+    "https://assets.wuiltweb.com/233457/11302025113422692c2bbe21154.jpg",
+    "https://assets.wuiltweb.com/233457/11302025113319692c2b7f0543e.jpg",
+    "https://assets.wuiltweb.com/233457/11302025113244692c2b5c8e3ec.jpg"
+   ]
+  },
+  {
+   "slug": "aero-city-coco-17-3000wattblack-electric-scooter",
+   "source": "aero-city-coco-17-3000wattblack-electric-scooter",
+   "name": "Aero City Coco 17 3000watt Black Electric Scooter",
+   "category": "scooters",
+   "make": "AERO",
+   "specs": {},
+   "phones": [],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/111520252037146918e47a6bd3d.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/111520252037146918e47a6bd3d.jpg",
+    "https://assets.wuiltweb.com/233457/111520252036546918e46679b93.jpg",
+    "https://assets.wuiltweb.com/233457/111520252036336918e4514071b.jpg",
+    "https://assets.wuiltweb.com/233457/111520252035556918e42bc97cb.jpg",
+    "https://assets.wuiltweb.com/233457/111520252035236918e40b4e634.jpg",
+    "https://assets.wuiltweb.com/233457/111520252034356918e3db83a53.jpg"
+   ]
+  },
+  {
+   "slug": "bmw-ce-02-2024-black",
+   "source": "bmw-ce-02-2024-black",
+   "name": "BMW CE 02 2024 - Black",
+   "category": "scooters",
+   "make": "BMW",
+   "model": "CE 02",
+   "year": 2024,
+   "specs": {
+    "MILE": "1072"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/061720261035226a32786aadf6a.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/061720261035226a32786aadf6a.jpg",
+    "https://assets.wuiltweb.com/233457/061720261034126a32782478977.jpg",
+    "https://assets.wuiltweb.com/233457/061720261033366a327800b2af0.jpg",
+    "https://assets.wuiltweb.com/233457/061720261033046a3277e047a32.jpg",
+    "https://assets.wuiltweb.com/233457/061720261034486a327848d9092.jpg"
+   ]
+  },
+  {
+   "slug": "bmw-ce-02-black-2024",
+   "source": "bmw-ce-02-black-2024",
+   "name": "BMW CE 02 Black - 2024",
+   "category": "scooters",
+   "make": "BMW",
+   "model": "CE 02",
+   "year": 2024,
+   "specs": {
+    "MILE": "969"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100320261846576ac14da1a7744.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100320261846576ac14da1a7744.webp",
+    "https://assets.wuiltweb.com/233457/100320261846146ac14d769d1b5.webp",
+    "https://assets.wuiltweb.com/233457/100320261844516ac14d239ebda.webp",
+    "https://assets.wuiltweb.com/233457/100320261843446ac14ce00c318.webp",
+    "https://assets.wuiltweb.com/233457/100320261842356ac14c9ba106b.webp",
+    "https://assets.wuiltweb.com/233457/100320261839466ac14bf2adef8.webp"
+   ]
+  },
+  {
+   "slug": "ktm-450-sx-f-2017-orange",
+   "source": "ktm-450-sx-f-2017-orange",
+   "name": "KTM 450 SX - F 2017 - Orange",
+   "category": "buggies-and-dirt-bike",
+   "make": "KTM",
+   "model": "450 SX-F",
+   "year": 2017,
+   "specs": {
+    "HOURS": "161"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/0121202412053565ad088fc4198.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/0121202412053565ad088fc4198.jpg",
+    "https://assets.wuiltweb.com/233457/0121202412052165ad0881dae70.jpg",
+    "https://assets.wuiltweb.com/233457/0121202412050765ad08733b186.jpg",
+    "https://assets.wuiltweb.com/233457/0121202412045265ad0864111bb.jpg",
+    "https://assets.wuiltweb.com/233457/0121202412043365ad0851773fd.jpg",
+    "https://assets.wuiltweb.com/233457/0121202412054865ad089cdf089.jpg"
+   ]
+  },
+  {
+   "slug": "can-am-mvaerick-x3-x-ds-2023-black",
+   "source": "can-am-mvaerick-x3-x-ds-2023-black",
+   "name": "Can Am Mvaerick X3 X DS 2023 - Black",
+   "category": "buggies-and-dirt-bike",
+   "make": "CAN AM",
+   "model": "MVAERICK X3 X DS",
+   "year": 2023,
+   "km": "535",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/061420260849436a2e6b27119d2.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/061420260849436a2e6b27119d2.jpg",
+    "https://assets.wuiltweb.com/233457/061420260843576a2e69cd67c4b.jpg",
+    "https://assets.wuiltweb.com/233457/061420260843186a2e69a6bcf85.jpg",
+    "https://assets.wuiltweb.com/233457/061420260849216a2e6b1118454.jpg",
+    "https://assets.wuiltweb.com/233457/061420260848566a2e6af82ae1e.jpg",
+    "https://assets.wuiltweb.com/233457/061420260848296a2e6addf1a28.jpg",
+    "https://assets.wuiltweb.com/233457/061420260847396a2e6aab94c64.jpg",
+    "https://assets.wuiltweb.com/233457/061420260847116a2e6a8f77174.jpg",
+    "https://assets.wuiltweb.com/233457/061420260846226a2e6a5ee4911.jpg",
+    "https://assets.wuiltweb.com/233457/061420260845576a2e6a4545467.jpg",
+    "https://assets.wuiltweb.com/233457/061420260845316a2e6a2b9e883.jpg",
+    "https://assets.wuiltweb.com/233457/061420260845056a2e6a11ab4d3.jpg",
+    "https://assets.wuiltweb.com/233457/061420260841226a2e693224f80.jpg"
+   ]
+  },
+  {
+   "slug": "electric-buggy-ssr-2026-black",
+   "source": "electric-buggy-ssr-2026-black",
+   "name": "Electric Buggy SSR 2026 - Black",
+   "category": "buggies-and-dirt-bike",
+   "make": "ELECTRIC BUGGY",
+   "model": "SSR",
+   "year": 2026,
+   "km": "ZERO",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/061820261610266a341872abfe3.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/061820261610266a341872abfe3.jpg",
+    "https://assets.wuiltweb.com/233457/061820261609376a3418417581b.jpg",
+    "https://assets.wuiltweb.com/233457/061820261608346a3418024b375.jpg",
+    "https://assets.wuiltweb.com/233457/061820261607206a3417b8bfaa7.jpg",
+    "https://assets.wuiltweb.com/233457/061820261605066a3417322924d.jpg",
+    "https://assets.wuiltweb.com/233457/061820261605486a34175ca5146.jpg"
+   ]
+  },
+  {
+   "slug": "electric-buggy-ssr-black-2026",
+   "source": "electric-buggy-ssr-black-2026",
+   "name": "Electric Buggy SSR Black - 2026",
+   "category": "buggies-and-dirt-bike",
+   "make": "ELECTRIC BUGGY",
+   "model": "SSR",
+   "year": 2026,
+   "km": "ZERO",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/061820261610266a341872abfe3.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/061820261610266a341872abfe3.jpg",
+    "https://assets.wuiltweb.com/233457/061820261609376a3418417581b.jpg",
+    "https://assets.wuiltweb.com/233457/061820261608346a3418024b375.jpg",
+    "https://assets.wuiltweb.com/233457/061820261607206a3417b8bfaa7.jpg",
+    "https://assets.wuiltweb.com/233457/061820261605066a3417322924d.jpg",
+    "https://assets.wuiltweb.com/233457/061820261605486a34175ca5146.jpg"
+   ]
+  },
+  {
+   "slug": "can-am-ryker-2020-black",
+   "source": "can-am-ryker-2020-black",
+   "name": "Can Am Ryker 2020 - Black",
+   "category": "buggies-and-dirt-bike",
+   "make": "CAN AM",
+   "model": "RYKER",
+   "year": 2020,
+   "km": "8040",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/082420261050206a8c21ec166f0.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/082420261050206a8c21ec166f0.webp",
+    "https://assets.wuiltweb.com/233457/082420261050496a8c2209decf8.webp",
+    "https://assets.wuiltweb.com/233457/082420261049496a8c21cd75df8.webp",
+    "https://assets.wuiltweb.com/233457/082420261049136a8c21a938688.webp",
+    "https://assets.wuiltweb.com/233457/082420261047226a8c213a60099.webp",
+    "https://assets.wuiltweb.com/233457/082420261026206a8c1c4cbafaa.webp",
+    "https://assets.wuiltweb.com/233457/082420261416366a8c524442042.webp"
+   ]
+  },
+  {
+   "slug": "can-am-spyder-f3-2019-black",
+   "source": "can-am-spyder-f3-2019-black",
+   "name": "Can Am Spyder F3 2019 - Black",
+   "category": "buggies-and-dirt-bike",
+   "make": "CAN AM",
+   "model": "SPYDER F3",
+   "year": 2019,
+   "specs": {
+    "MILE": "14878"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/083020261427476a943de3e4fb7.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/083020261427476a943de3e4fb7.webp",
+    "https://assets.wuiltweb.com/233457/083020261427086a943dbcdfbb0.webp",
+    "https://assets.wuiltweb.com/233457/083020261426386a943d9ea6603.webp",
+    "https://assets.wuiltweb.com/233457/083020261426086a943d80926a9.webp",
+    "https://assets.wuiltweb.com/233457/083020261425316a943d5b30228.webp",
+    "https://assets.wuiltweb.com/233457/083020261424246a943d180fa0f.webp",
+    "https://assets.wuiltweb.com/233457/083020261423546a943cfa9b1c3.webp",
+    "https://assets.wuiltweb.com/233457/083020261422506a943cba01bfd.webp",
+    "https://assets.wuiltweb.com/233457/083020261422126a943c9401bb3.webp",
+    "https://assets.wuiltweb.com/233457/083020261418226a943bae8611d.webp"
+   ]
+  },
+  {
+   "slug": "can-am-spyder-f3s-2019-blue",
+   "source": "can-am-spyder-f3s-2019-blue",
+   "name": "Can Am Spyder F3S 2019 - Blue",
+   "category": "buggies-and-dirt-bike",
+   "make": "CAN AM",
+   "model": "SPYDER F3S",
+   "year": 2019,
+   "specs": {
+    "MILE": "8083"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090620261114226a9d4b0eb4615.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090620261114226a9d4b0eb4615.webp",
+    "https://assets.wuiltweb.com/233457/090620261119556a9d4c5b4f283.webp",
+    "https://assets.wuiltweb.com/233457/090620261119186a9d4c361fa43.webp",
+    "https://assets.wuiltweb.com/233457/090620261115296a9d4b519bb9b.webp",
+    "https://assets.wuiltweb.com/233457/090620261154166a9d5468107aa.webp",
+    "https://assets.wuiltweb.com/233457/090620261153406a9d5444c83e0.webp",
+    "https://assets.wuiltweb.com/233457/090620261151386a9d53ca7cfeb.webp",
+    "https://assets.wuiltweb.com/233457/090620261203026a9d5676e9c58.webp",
+    "https://assets.wuiltweb.com/233457/090620261201456a9d5629167eb.webp"
+   ]
+  },
+  {
+   "slug": "honda-rancher-4-4-2026-oily",
+   "source": "honda-rancher-4-4-2026-oily",
+   "name": "Honda Rancher 4 & 4 2026 - Oily",
+   "category": "buggies-and-dirt-bike",
+   "make": "HONDA",
+   "model": "RANCHER 4&4",
+   "year": 2026,
+   "km": "ZERO",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/090720261022456a9e907567cfc.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/090720261022456a9e907567cfc.webp",
+    "https://assets.wuiltweb.com/233457/090720261022086a9e9050738b0.webp",
+    "https://assets.wuiltweb.com/233457/090720261021246a9e90243b5f2.webp",
+    "https://assets.wuiltweb.com/233457/090720261020426a9e8ffaeca0c.webp",
+    "https://assets.wuiltweb.com/233457/090720261020006a9e8fd0e3587.webp",
+    "https://assets.wuiltweb.com/233457/090720261019116a9e8f9f51022.webp",
+    "https://assets.wuiltweb.com/233457/090720261018246a9e8f7099646.webp",
+    "https://assets.wuiltweb.com/233457/090720261017396a9e8f430c835.webp",
+    "https://assets.wuiltweb.com/233457/090720261016546a9e8f16aeb4e.webp",
+    "https://assets.wuiltweb.com/233457/090720261016086a9e8ee8e043a.webp",
+    "https://assets.wuiltweb.com/233457/090720261015246a9e8ebc9c4f6.webp",
+    "https://assets.wuiltweb.com/233457/090720261013546a9e8e62c4aa6.webp",
+    "https://assets.wuiltweb.com/233457/090720261013106a9e8e364e276.webp",
+    "https://assets.wuiltweb.com/233457/090720261012276a9e8e0b7cc89.webp",
+    "https://assets.wuiltweb.com/233457/090720261011466a9e8de2ba18a.webp",
+    "https://assets.wuiltweb.com/233457/090720261000486a9e8b506b596.webp",
+    "https://assets.wuiltweb.com/233457/090720261010246a9e8d901986c.webp",
+    "https://assets.wuiltweb.com/233457/090720261009416a9e8d6588ca4.webp"
+   ]
+  },
+  {
+   "slug": "can-am-ryker-black-2022",
+   "source": "can-am-ryker-black-2022",
+   "name": "Can Am Ryker Black - 2022",
+   "category": "buggies-and-dirt-bike",
+   "make": "CAN AM",
+   "model": "RYKER",
+   "year": 2022,
+   "specs": {
+    "MILE": "286"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/101120260829516acb48ffe79fd.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/101120260829516acb48ffe79fd.webp",
+    "https://assets.wuiltweb.com/233457/101120260830306acb492643eb2.webp",
+    "https://assets.wuiltweb.com/233457/101120260828376acb48b5d42eb.webp",
+    "https://assets.wuiltweb.com/233457/101120260829156acb48db4391f.webp",
+    "https://assets.wuiltweb.com/233457/101120260827596acb488f4a427.webp",
+    "https://assets.wuiltweb.com/233457/101120260826086acb482051be7.webp",
+    "https://assets.wuiltweb.com/233457/101120260825316acb47fb83010.webp",
+    "https://assets.wuiltweb.com/233457/101120260822166acb473879e86.webp"
+   ]
+  },
+  {
+   "slug": "honda-rancher-4-4-2026-red",
+   "source": "honda-rancher-4-4-2026-red",
+   "name": "Honda Rancher 4 & 4 2026 - Red",
+   "category": "buggies-and-dirt-bike",
+   "make": "HONDA",
+   "model": "RANCHER 4&4",
+   "year": 2026,
+   "km": "92",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/102120260726356ad8692bd6be2.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/102120260726356ad8692bd6be2.webp",
+    "https://assets.wuiltweb.com/233457/102120260725546ad86902dcc8c.webp",
+    "https://assets.wuiltweb.com/233457/102120260725116ad868d7348c9.webp",
+    "https://assets.wuiltweb.com/233457/102120260724286ad868aca4f64.webp",
+    "https://assets.wuiltweb.com/233457/102120260723506ad868866c28f.webp",
+    "https://assets.wuiltweb.com/233457/102120260723106ad8685e7bb10.webp",
+    "https://assets.wuiltweb.com/233457/102120260722206ad8682ce41fc.webp",
+    "https://assets.wuiltweb.com/233457/102120260719076ad8676b2611a.webp"
+   ]
+  },
+  {
+   "slug": "harley-davidson-tri-glide-ultra-2021-oily",
+   "source": "harley-davidson-tri-glide-ultra-2021-oily",
+   "name": "Harley Davidson Tri Glide Ultra 2021 - Oily",
+   "category": "buggies-and-dirt-bike",
+   "make": "HARLEY DAVIDSON",
+   "model": "TRI GLIDE ULTRA",
+   "year": 2021,
+   "km": "33509",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/102120261008396ad88f2786ee5.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/102120261008396ad88f2786ee5.webp",
+    "https://assets.wuiltweb.com/233457/102120261007246ad88edc17c36.webp",
+    "https://assets.wuiltweb.com/233457/102120261006566ad88ec072a4d.webp",
+    "https://assets.wuiltweb.com/233457/102120261006206ad88e9c83e20.webp",
+    "https://assets.wuiltweb.com/233457/102120261008006ad88f00c07f9.webp",
+    "https://assets.wuiltweb.com/233457/102120261005386ad88e72dce83.webp",
+    "https://assets.wuiltweb.com/233457/102120261004586ad88e4aef6ae.webp",
+    "https://assets.wuiltweb.com/233457/102120261004226ad88e2674ced.webp",
+    "https://assets.wuiltweb.com/233457/102120260959426ad88d0ecf0ec.webp"
+   ]
+  },
+  {
+   "slug": "ducati-diavel-2013-blue",
+   "source": "ducati-diavel-2013-blue",
+   "name": "Ducati Diavel 2013 - Blue",
+   "category": "sport-touring",
+   "make": "DUCATI",
+   "model": "DIAVEL",
+   "year": 2013,
+   "km": "20.881",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "TERMIGNONI EXHAUST"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/01172026094447696b5a0f5b336.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/01172026094447696b5a0f5b336.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094415696b59ef2a0a7.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094342696b59ce89b7f.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094309696b59ad2ea1d.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094233696b5989af77b.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094159696b59671753e.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094119696b593f9218a.jpg",
+    "https://assets.wuiltweb.com/233457/01172026094033696b5911a5596.jpg",
+    "https://assets.wuiltweb.com/233457/01172026093953696b58e9afd21.jpg"
+   ]
+  },
+  {
+   "slug": "kawasaki-h2sxse-2018-green",
+   "source": "kawasaki-h2sxse-2018-green",
+   "name": "Kawasaki H2SXSE 2018 - Green",
+   "category": "sport-touring",
+   "make": "KAWASAKI",
+   "model": "H2SXSE",
+   "year": 2018,
+   "km": "7818",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Akrapovič Exhaust System",
+    "R&G SLIDERS",
+    "REAR RACK GIVI",
+    "QUADLOCK MOBILE HOLDER"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/0423202618462369ea68ff43f76.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/0423202618462369ea68ff43f76.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618455569ea68e35de12.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618453069ea68cab69f6.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618451169ea68b7a749e.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618444369ea689bf2a18.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618442069ea688436a7b.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618433169ea6853bb688.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618440269ea68725059f.jpg",
+    "https://assets.wuiltweb.com/233457/0423202618431169ea683f9a690.jpg"
+   ]
+  },
+  {
+   "slug": "ducati-x-diavel-2020-black",
+   "source": "ducati-x-diavel-2020-black",
+   "name": "Ducati X - diavel 2020 - Black",
+   "category": "sport-touring",
+   "make": "DUCATI",
+   "model": "X-DIAVEL",
+   "year": 2020,
+   "km": "9551",
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [
+    "Billet Aluminum Covers",
+    "Mirrors",
+    "LED Headlight"
+   ],
+   "image": "https://assets.wuiltweb.com/233457/062020261423216a36a25934baf.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/062020261423216a36a25934baf.jpg",
+    "https://assets.wuiltweb.com/233457/062020261422176a36a2197ad3e.jpg",
+    "https://assets.wuiltweb.com/233457/062020261421286a36a1e8ed420.jpg",
+    "https://assets.wuiltweb.com/233457/062020261420296a36a1ad5939b.jpg",
+    "https://assets.wuiltweb.com/233457/062020261420016a36a19184351.jpg",
+    "https://assets.wuiltweb.com/233457/062020261419396a36a17b77f22.jpg",
+    "https://assets.wuiltweb.com/233457/062020261419176a36a1654bcba.jpg",
+    "https://assets.wuiltweb.com/233457/062020261418416a36a141ddb04.jpg",
+    "https://assets.wuiltweb.com/233457/061520261002316a2fcdb78c4d5.jpg",
+    "https://assets.wuiltweb.com/233457/061520261008176a2fcf1195f99.jpg",
+    "https://assets.wuiltweb.com/233457/061520261006266a2fcea2d7938.jpg",
+    "https://assets.wuiltweb.com/233457/061520261007046a2fcec83559b.jpg",
+    "https://assets.wuiltweb.com/233457/061520261007396a2fceebae29b.jpg",
+    "https://assets.wuiltweb.com/233457/061520261005396a2fce73430ca.jpg",
+    "https://assets.wuiltweb.com/233457/061520261004556a2fce47a1c2d.jpg",
+    "https://assets.wuiltweb.com/233457/061520261004246a2fce2894339.jpg",
+    "https://assets.wuiltweb.com/233457/061520261003376a2fcdf9b7b36.jpg",
+    "https://assets.wuiltweb.com/233457/061520261003016a2fcdd5bb2e4.jpg"
+   ]
+  },
+  {
+   "slug": "ducati-x-diavel-2018-white",
+   "source": "ducati-x-diavel-2018-white",
+   "name": "Ducati X - diavel 2018 - White",
+   "category": "sport-touring",
+   "make": "DUCATI",
+   "model": "X-DIAVEL",
+   "year": 2018,
+   "specs": {
+    "MILE": "2427"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/101820260921296ad48f993ae3d.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/101820260921296ad48f993ae3d.webp",
+    "https://assets.wuiltweb.com/233457/101820260920506ad48f72b0e76.webp",
+    "https://assets.wuiltweb.com/233457/101820260920136ad48f4d1163b.webp",
+    "https://assets.wuiltweb.com/233457/101820260919366ad48f28239e6.webp",
+    "https://assets.wuiltweb.com/233457/101820260919036ad48f071cc84.webp",
+    "https://assets.wuiltweb.com/233457/101820260918236ad48edfd51b1.webp",
+    "https://assets.wuiltweb.com/233457/101820260917386ad48eb2c1d0d.webp",
+    "https://assets.wuiltweb.com/233457/101820260916546ad48e86c7e12.webp",
+    "https://assets.wuiltweb.com/233457/101820260916096ad48e5914e55.webp",
+    "https://assets.wuiltweb.com/233457/101820260915286ad48e30c0d98.webp",
+    "https://assets.wuiltweb.com/233457/101820260911266ad48d3e6fd4d.webp"
+   ]
+  },
+  {
+   "slug": "seadoo-spark-for3-90-2024-black-yellow",
+   "source": "seadoo-spark-for3-90-2024-black-yellow",
+   "name": "Seadoo Spark For3 - 90 2024 - Black & yellow",
+   "category": "jet-ski",
+   "make": "SEADOO",
+   "model": "SPARK FOR3-90",
+   "year": 2024,
+   "specs": {
+    "HOURS": "30"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/052520261058546a142b6e43b0a.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/052520261058546a142b6e43b0a.jpg",
+    "https://assets.wuiltweb.com/233457/052520261058136a142b45563ba.jpg",
+    "https://assets.wuiltweb.com/233457/052520261057206a142b10e6224.jpg",
+    "https://assets.wuiltweb.com/233457/052520261056376a142ae51b781.jpg",
+    "https://assets.wuiltweb.com/233457/052520261055596a142abf1b7cd.jpg",
+    "https://assets.wuiltweb.com/233457/052520261055196a142a971d53b.jpg",
+    "https://assets.wuiltweb.com/233457/052520261054476a142a772d282.jpg",
+    "https://assets.wuiltweb.com/233457/052520261054156a142a570cb02.jpg",
+    "https://assets.wuiltweb.com/233457/052520261053526a142a4063462.jpg",
+    "https://assets.wuiltweb.com/233457/052520261053056a142a111fea5.jpg"
+   ]
+  },
+  {
+   "slug": "four-winns-sl222-2009-white",
+   "source": "four-winns-sl222-2009-white",
+   "name": "Four Winns SL222 2009 - White",
+   "category": "boats",
+   "make": "FOUR WINNS",
+   "model": "SL222",
+   "year": 2009,
+   "specs": {
+    "HOURS": "430"
+   },
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/0314202622271369b5e0c130319.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/0314202622271369b5e0c130319.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622373669b5e3307d640.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622381169b5e353b3e92.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622365269b5e3042a814.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622362069b5e2e43aec3.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622344169b5e281cd8e0.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622350769b5e29b437d5.jpg",
+    "https://assets.wuiltweb.com/233457/0314202622355669b5e2cc6878f.jpg"
+   ]
+  },
+  {
+   "slug": "yamaha-golf-car-drive-2-2021-gray",
+   "source": "yamaha-golf-car-drive-2-2021-gray",
+   "name": "Yamaha Golf Car Drive 2 2021 - Gray",
+   "category": "golf-car",
+   "make": "YAMAHA",
+   "model": "GOLF CAR DRIVE 2",
+   "year": 2021,
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/061820261123276a33d52faf8cb.jpg",
+   "images": [
+    "https://assets.wuiltweb.com/233457/061820261123276a33d52faf8cb.jpg",
+    "https://assets.wuiltweb.com/233457/061820261122456a33d505de77b.jpg",
+    "https://assets.wuiltweb.com/233457/061820261121586a33d4d69cab6.jpg",
+    "https://assets.wuiltweb.com/233457/061820261121146a33d4aa7bd11.jpg",
+    "https://assets.wuiltweb.com/233457/061820261119376a33d449bab8c.jpg",
+    "https://assets.wuiltweb.com/233457/061820261118486a33d418e4ffb.jpg",
+    "https://assets.wuiltweb.com/233457/061820261118116a33d3f3cebd9.jpg",
+    "https://assets.wuiltweb.com/233457/061820261116326a33d390a6575.jpg",
+    "https://assets.wuiltweb.com/233457/061820261115526a33d36888732.jpg",
+    "https://assets.wuiltweb.com/233457/061820261111536a33d279c8e8c.jpg"
+   ]
+  },
+  {
+   "slug": "renault-twizy-electric-car-2020-white",
+   "source": "renault-twizy-electric-car-2020-white",
+   "name": "Renault Twizy Electric Car 2020 - White",
+   "category": "electric-car",
+   "make": "RENAULT",
+   "model": "TWIZY",
+   "year": 2020,
+   "specs": {},
+   "phones": [
+    "01098951784",
+    "01012008707",
+    "01146211447",
+    "01130626404"
+   ],
+   "notes": [],
+   "image": "https://assets.wuiltweb.com/233457/100420261011146ac22642c3013.webp",
+   "images": [
+    "https://assets.wuiltweb.com/233457/100420261011146ac22642c3013.webp",
+    "https://assets.wuiltweb.com/233457/100420261010376ac2261d691f5.webp",
+    "https://assets.wuiltweb.com/233457/100420261009556ac225f322e3d.webp",
+    "https://assets.wuiltweb.com/233457/100420261009066ac225c2e5c7c.webp",
+    "https://assets.wuiltweb.com/233457/100420261008286ac2259c547c3.webp",
+    "https://assets.wuiltweb.com/233457/100420261007476ac225732b7e9.webp",
+    "https://assets.wuiltweb.com/233457/100420261007056ac22549edb93.webp",
+    "https://assets.wuiltweb.com/233457/100420261003046ac22458316d5.webp"
+   ]
+  }
+ ]
+}
