@@ -5,6 +5,7 @@ import { CartProvider } from "@/components/CartProvider";
 import Header from "@/components/Header";
 import CartDrawer from "@/components/CartDrawer";
 import Footer, { Newsletter } from "@/components/Footer";
+import Preloader from "@/components/Preloader";
 import { STORE, bikeCategories, groups, slugify } from "@/lib/data";
 
 const display = Barlow_Condensed({ subsets: ["latin"], weight: ["500", "600", "700", "800"], variable: "--font-display" });
@@ -30,6 +31,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
+        {/* Loading screen on first load (hidden when JavaScript is off, since it is JS that removes it) */}
+        <Preloader />
+        <noscript>
+          <style>{"#preloader{display:none!important}"}</style>
+        </noscript>
         <CartProvider>
           <a href="#main" className="skip">
             Skip to content

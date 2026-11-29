@@ -53,7 +53,13 @@ export default async function Home() {
       </section>
 
       {/* New arrivals (live store data): draggable, auto-moving slider */}
-      <ProductCarousel eyebrow="Just landed" title="New Arrivals" items={arrivals.map((p) => toItem(p, "New"))} />
+      <ProductCarousel
+        eyebrow="Just landed"
+        title="New Arrivals"
+        intro="The latest helmets, riding gear and parts to reach our shelves. Drag to browse, or pick a section."
+        items={arrivals.map((p) => toItem(p, "New"))}
+        tabs={tabs}
+      />
 
 
       {/* Split promo banners */}
@@ -81,7 +87,14 @@ export default async function Home() {
       {/* Brand logo slider: safety brands, parts brands, motorcycle makes */}
       <BrandMarquee />
 
-      <ProductCarousel eyebrow="Limited offers" title="On Sale" items={sale.map((p) => toItem(p))} variant="dark" interval={4200} />
+      <ProductCarousel
+        eyebrow="Limited offers"
+        title="On Sale"
+        intro="Original gear and parts at reduced prices, while stock lasts. Cash on delivery all over Egypt."
+        items={sale.map((p) => toItem(p))}
+        variant="dark"
+        interval={4200}
+      />
 
       {/* Garage / showroom editorial */}
       <section className="editorial">

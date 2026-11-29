@@ -255,7 +255,7 @@ export default function ProductCarousel({ eyebrow, title, intro, items, tabs, hr
             {eyebrow}
           </p>
           <h2 className="mt-4 font-heading text-5xl font-extrabold uppercase leading-[0.9] sm:text-6xl">{title}</h2>
-          {maxOff > 0 && (
+          {dark && maxOff > 0 && (
             <p className="mt-4 font-heading text-2xl font-bold uppercase text-brand">Save up to {maxOff}%</p>
           )}
           <p className={`mt-4 max-w-sm text-[15px] leading-relaxed ${muted}`}>{intro}</p>
