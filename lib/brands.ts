@@ -2,8 +2,9 @@
 // - safety / parts brands: detected brands of the shop products (lib/catalog.json), most products first
 // - motorcycle makes: the makes in the showroom (lib/showroom.json), most vehicles first
 //
-// Logos: put <slug>.svg or <slug>.png in public/brands/ and it is picked up automatically on the next
-// build. Brands without a logo file are shown as a styled wordmark.
+// Logos: public/brands/<slug>.png, a single-colour (black) mark on a transparent background, trimmed tight.
+// The slider recolours it with CSS (it's used as a mask), so every logo looks the same style.
+// A new PNG is picked up automatically on the next build; brands without one show as a text wordmark.
 // (Server-only: reads the public/ folder.)
 
 import fs from "node:fs";
@@ -16,12 +17,25 @@ export type BrandRow = { title: string; brands: Brand[] };
 
 const slug = (s: string) => s.toLowerCase().replace(/&/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-function withLogo(b: Brand): Brand {
-  for (const ext of ["svg", "png", "webp"]) {
-    const file = `/brands/${b.slug}.${ext}`;
-    if (fs.existsSync(path.join(process.cwd(), "public", file))) return { ...b, logo: file };
+// width/height straight from the PNG header (bytes 16-23), so logos keep their proportions
+function pngSize(file: string): { w: number; h: number } | undefined {
+  const fd = fs.openSync(file, "r");
+  try {
+    const buf = Buffer.alloc(24);
+    fs.readSync(fd, buf, 0, 24, 0);
+    if (buf.toString("ascii", 1, 4) !== "PNG") return undefined;
+    return { w: buf.readUInt32BE(16), h: buf.readUInt32BE(20) };
+  } finally {
+    fs.closeSync(fd);
   }
-  return b;
+}
+
+function withLogo(b: Brand): Brand {
+  const rel = `/brands/${b.slug}.png`;
+  const abs = path.join(process.cwd(), "public", rel);
+  if (!fs.existsSync(abs)) return b;
+  const size = pngSize(abs);
+  return size ? { ...b, logo: rel, ...size } : b;
 }
 
 // Vendor names that aren't brands (Shopify vendor field is sometimes a product type)

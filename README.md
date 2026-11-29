@@ -73,6 +73,8 @@ Old Shopify links (`/products/<handle>`) redirect to `/product/<handle>`.
 The home page slider (`components/BrandMarquee.tsx`) builds its three rows from the data in `lib/brands.ts`:
 helmet/safety brands and parts brands from the shop products, and motorcycle makes from the showroom.
 
-- **Add or replace a logo:** save it as `public/brands/<slug>.svg` (or `.png`), e.g. `ls2.svg`, `harley-davidson.svg`,
-  `can-am.svg`, then rebuild. Brands without a logo file show as a text wordmark.
-- Current logos come from Wikimedia Commons (public domain); see `public/brands/SOURCES.md`.
+- All logos share one look: single colour, same visual size, no boxes. The site uses `public/brands/<slug>.png`, a
+  **black logo on a transparent background**, and recolours it with CSS (grey, black on hover).
+- **Add or replace a logo:** save a black-on-transparent PNG as `public/brands/<slug>.png` (e.g. `ls2.png`,
+  `can-am.png`, `michelin.png`), trimmed tight, about 160px tall, then rebuild. Brands without a file show as a text wordmark.
+- The original colour logos are in `public/brands/original/` (from Wikimedia Commons, see `public/brands/SOURCES.md`).
