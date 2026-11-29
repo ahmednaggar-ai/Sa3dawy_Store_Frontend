@@ -14,7 +14,10 @@ export const IMAGES = {
   heroRider: u("1558980664-10e7170b5df9"),
   showroom: u("1770923898142-cffac04c2691"),
   lounge: u("1771402382481-de35db6c4159"),
-  workshop: u("1621905251189-08b45d6a269e"),
+  // real photo of the Sa3dawy showroom floor (from sa3dawy.com)
+  garage: "https://assets.wuiltweb.com/233457/01212026171327697109378e65b.jpg",
+  // hero background: rider on an open road
+  heroBg: u("1558980664-10e7170b5df9"),
   riderGear: u("1611004061243-b8cd8c3fc7ba"),
   helmet: u("1611004061856-ccc3cbe944b2"),
   gloves: u("1792591965213-0df73aff658d"),

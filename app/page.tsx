@@ -1,38 +1,37 @@
 import Image from "next/image";
 import Link from "next/link";
 import BrandMarquee from "@/components/BrandMarquee";
-import { BikeCategoryTile, ProductCard } from "@/components/Cards";
-import { IMAGES, STORE, bikeCategories, getNewArrivals, getOnSale, groups } from "@/lib/data";
+import { BikeCategoryTile } from "@/components/Cards";
+import Hero from "@/components/Hero";
+import ProductCarousel, { type CarouselItem } from "@/components/ProductCarousel";
+import { IMAGES, STORE, bikeCategories, getOnSale, getProducts, groups, type Product } from "@/lib/data";
 
+// Only what the slider card needs is sent to the browser
+const toItem = (p: Product, badge?: string): CarouselItem => ({
+  slug: p.slug,
+  name: p.name,
+  brand: p.vendor ?? p.category,
+  group: p.group,
+  price: p.price,
+  compareAt: p.compareAt,
+  image: p.image,
+  image2: p.images[1],
+  badge,
+  hasOptions: p.options.length > 0,
+});
 
 export default async function Home() {
-  const [arrivals, sale] = await Promise.all([getNewArrivals(12), getOnSale(12)]);
+  // New arrivals: the 6 newest in-stock products of every section, so each tab has something to show
+  const perGroup = await Promise.all(
+    groups.map(async (g) => (await getProducts({ group: g.key, sort: "new" })).filter((p) => p.available).slice(0, 6)),
+  );
+  const arrivals = perGroup.flat().sort((a, b) => (b.createdAt ?? "").localeCompare(a.createdAt ?? ""));
+  const sale = await getOnSale(16);
+  const tabs = groups.map((g) => ({ key: g.key, label: g.label }));
 
   return (
     <>
-      {/* Hero */}
-      <section className="hero">
-        <Image src={IMAGES.hero} alt="Sport motorcycle on an open road" fill priority sizes="100vw" />
-        <div className="container hero-content">
-          <p className="eyebrow">Sa3dawy Garage &middot; New Cairo</p>
-          <h1>
-            All you need.
-            <br />
-            One place.
-          </h1>
-          <p className="lead">
-            Helmets, certified riding gear, performance and OEM parts, and a garage that fits it all. Cash on delivery all over Egypt.
-          </p>
-          <div className="hero-ctas">
-            <Link href="/shop/helmets" className="btn btn-red">
-              Shop Helmets
-            </Link>
-            <Link href="/shop/parts" className="btn btn-outline">
-              Find Parts
-            </Link>
-          </div>
-        </div>
-      </section>
+      <Hero />
 
       {/* Categories */}
       <section className="section">
@@ -53,24 +52,9 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* New arrivals (live store data) */}
-      {arrivals.length > 0 && (
-        <section className="section" style={{ paddingTop: 0 }}>
-          <div className="container">
-            <div className="section-head">
-              <h2>New Arrivals</h2>
-              <Link href="/shop/parts?sort=new" className="link-arrow">
-                View all
-              </Link>
-            </div>
-            <div className="rail">
-              {arrivals.map((p) => (
-                <ProductCard key={p.slug} p={p} />
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      {/* New arrivals (live store data): draggable, auto-moving slider */}
+      <ProductCarousel eyebrow="Just landed" title="New Arrivals" items={arrivals.map((p) => toItem(p, "New"))} />
+
 
       {/* Split promo banners */}
       <section className="split">
@@ -97,25 +81,12 @@ export default async function Home() {
       {/* Brand logo slider: safety brands, parts brands, motorcycle makes */}
       <BrandMarquee />
 
-      {sale.length > 0 && (
-        <section className="section" style={{ paddingTop: 0 }}>
-          <div className="container">
-            <div className="section-head">
-              <h2>On Sale</h2>
-            </div>
-            <div className="rail">
-              {sale.map((p) => (
-                <ProductCard key={p.slug} p={p} />
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      <ProductCarousel eyebrow="Limited offers" title="On Sale" items={sale.map((p) => toItem(p))} variant="dark" interval={4200} />
 
       {/* Garage / showroom editorial */}
       <section className="editorial">
         <div className="editorial-img">
-          <Image src={IMAGES.workshop} alt="Mechanic working in the garage" fill sizes="(max-width: 900px) 100vw, 55vw" />
+          <Image src={IMAGES.garage} alt="Suzuki Hayabusa on the Sa3dawy showroom floor" fill sizes="(max-width: 900px) 100vw, 55vw" />
         </div>
         <div className="editorial-copy">
           <p className="eyebrow">Sa3dawy Garage</p>

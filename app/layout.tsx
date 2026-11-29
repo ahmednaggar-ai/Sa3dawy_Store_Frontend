@@ -34,11 +34,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <a href="#main" className="skip">
             Skip to content
           </a>
-          <div className="announce">
-            <span>Cash on delivery all over Egypt</span>
-            <span className="hide-sm">Genuine parts &amp; certified gear</span>
-            <span className="hide-sm">Garage fitting in New Cairo</span>
-          </div>
           <Header groups={nav} bikeCategories={bikeNav} phone={STORE.phones[0]} />
           <CartDrawer />
           <main id="main">{children}</main>
