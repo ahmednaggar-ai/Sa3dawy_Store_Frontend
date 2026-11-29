@@ -13,6 +13,14 @@ export default function HeroBackground({ slides, interval = 6000 }: { slides: Bg
   const [prev, setPrev] = useState<number | null>(null);
   const [hidden, setHidden] = useState(false);
   const [reduced, setReduced] = useState(false);
+  // Load photos on demand: the first one with the page, each next one only once the slideshow gets close to it,
+  // so the page doesn't download all background photos at once.
+  const [reached, setReached] = useState(-1); // -1 until hydrated: server HTML only has the first photo
+  const shouldRender = (i: number) => i === 0 || (reached >= 0 && i <= reached + 1);
+
+  useEffect(() => {
+    setReached((r) => Math.max(r, index));
+  }, [index]);
 
   useEffect(() => {
     setReduced(window.matchMedia("(prefers-reduced-motion: reduce)").matches);
@@ -32,6 +40,7 @@ export default function HeroBackground({ slides, interval = 6000 }: { slides: Bg
       <div aria-hidden className="absolute inset-0 -z-20 overflow-hidden">
         {slides.map((s, i) => {
           const visible = i === index;
+          if (!shouldRender(i)) return null;
           return (
             <Image
               key={s.src}

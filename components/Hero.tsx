@@ -2,10 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import HeroBackground, { type BgSlide } from "./HeroBackground";
 import { BRAND_ROWS } from "@/lib/brands";
-import { IMAGES, bikeCategories, bikes, getProducts } from "@/lib/data";
+import { IMAGES, bikeCategories, bikes, getProducts, unsplash } from "@/lib/data";
 
 const fmt = (n: number) => n.toLocaleString("en-US");
-const u = (id: string) => `https://images.unsplash.com/photo-${id}`;
+const u = unsplash;
 
 // Background slideshow: riding lifestyle photos (free Unsplash licence).
 // position = which part of the photo stays in view (the left side is covered by the text).

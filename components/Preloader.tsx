@@ -3,54 +3,22 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-const SHOW_MS = 2400; // progress fills over this time (from the start of page load)
-const FADE_MS = 600; // then fades out: 2400 + 600 = gone at ~3s
+const TOTAL_MS = 3000; // must match the CSS timeline (--animate-preloader-out ends at 2.4s + 0.6s)
 
-// Full-screen loading screen on the first page load. It is in the server HTML so it shows instantly,
-// waits until the page has finished loading (and at least SHOW_MS), then fades out and unmounts.
-// Client-side navigation doesn't remount the layout, so it only appears on a full load.
+// Loading screen on the first page load: the logo's own colours sweep across a dim SA3DAWY logo twice, then the logo
+// fills with its real colours and the screen fades out, gone at 3s.
+//
+// The whole timeline is CSS (see --animate-logo-sweep / --animate-logo-fill / --animate-preloader-out in
+// globals.css), so it starts the moment the HTML arrives and always ends at 3s, even if JavaScript is slow
+// or blocked. JavaScript only removes the element from the page afterwards.
 export default function Preloader() {
-  const [percent, setPercent] = useState(0);
-  const [leaving, setLeaving] = useState(false);
   const [gone, setGone] = useState(false);
 
   useEffect(() => {
-    const root = document.documentElement;
-    root.style.overflow = "hidden";
-
-    let loaded = document.readyState === "complete";
-    const onLoad = () => (loaded = true);
-    window.addEventListener("load", onLoad);
-
-    let raf = 0;
-    const tick = () => {
-      const t = performance.now(); // ms since navigation start
-      const p = Math.min(1, t / SHOW_MS);
-      // ease-out, and hold at 99% until the page has actually loaded
-      const eased = 1 - Math.pow(1 - p, 3);
-      setPercent(Math.round(eased * (loaded ? 100 : 99)));
-      if (p >= 1 && loaded) {
-        setPercent(100);
-        setLeaving(true);
-        return;
-      }
-      raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
-
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("load", onLoad);
-      root.style.overflow = "";
-    };
-  }, []);
-
-  useEffect(() => {
-    if (!leaving) return;
-    document.documentElement.style.overflow = "";
-    const id = setTimeout(() => setGone(true), FADE_MS);
+    // the CSS animation has been running since navigation start; remove the element when it's done
+    const id = setTimeout(() => setGone(true), Math.max(0, TOTAL_MS + 100 - performance.now()));
     return () => clearTimeout(id);
-  }, [leaving]);
+  }, []);
 
   if (gone) return null;
 
@@ -58,24 +26,36 @@ export default function Preloader() {
     <div
       id="preloader"
       role="status"
-      aria-live="polite"
       aria-label="Loading Sa3dawy Store"
-      className={`fixed inset-0 z-[200] flex flex-col items-center justify-center bg-ink text-white transition-opacity ease-out ${
-        leaving ? "pointer-events-none opacity-0" : "opacity-100"
-      }`}
-      style={{ transitionDuration: `${FADE_MS}ms` }}
+      onAnimationEnd={(e) => e.target === e.currentTarget && setGone(true)}
+      className="fixed inset-0 z-[200] grid animate-preloader-out place-items-center bg-ink"
     >
-      <div className="motion-safe:animate-fade-in flex flex-col items-center">
-        <Image src="/logo.png" alt="Sa3dawy Store" width={260} height={59} priority className="h-auto w-[200px] sm:w-[260px]" />
+      <div className="relative w-[260px] sm:w-[380px]">
+        {/* dim base logo */}
+        <Image src="/logo.png" alt="" width={623} height={141} priority unoptimized className="h-auto w-full opacity-[0.1]" />
 
-        <div className="mt-10 h-[3px] w-[220px] overflow-hidden rounded-full bg-white/15 sm:w-[280px]">
-          <div className="h-full origin-left rounded-full bg-brand" style={{ transform: `scaleX(${percent / 100})` }} />
-        </div>
+        {/* the logo in its original colours sweeping across, twice */}
+        <Image
+          src="/logo.png"
+          alt=""
+          width={623}
+          height={141}
+          priority
+          unoptimized
+          aria-hidden
+          className="absolute inset-0 h-auto w-full animate-logo-sweep motion-reduce:hidden"
+        />
 
-        <div className="mt-4 flex w-[220px] justify-between text-[11px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:w-[280px]">
-          <span>Sa3dawy Garage</span>
-          <span className="tabular-nums text-white">{percent}%</span>
-        </div>
+        {/* the real logo colours fill in and stay */}
+        <Image
+          src="/logo.png"
+          alt="Sa3dawy Store"
+          width={623}
+          height={141}
+          priority
+          unoptimized
+          className="absolute inset-0 h-auto w-full animate-logo-fill motion-reduce:animate-none"
+        />
       </div>
     </div>
   );

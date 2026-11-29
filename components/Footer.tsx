@@ -32,7 +32,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container footer-grid">
         <div>
-          <Image src="/logo.png" alt="Sa3dawy Store" width={230} height={52} />
+          <Image src="/logo.png" alt="Sa3dawy Store" width={230} height={52} unoptimized />
           <p className="muted">
             {STORE.tagline}.
             <br />

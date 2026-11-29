@@ -6,7 +6,9 @@
 import catalog from "./catalog.json";
 import showroom from "./showroom.json";
 
-const u = (id: string) => `https://images.unsplash.com/photo-${id}`;
+// Unsplash photo, capped at 2400px wide: Next's image optimizer downloads this once and resizes from it
+export const unsplash = (id: string) => `https://images.unsplash.com/photo-${id}?w=2400&q=80&auto=format&fit=crop`;
+const u = unsplash;
 
 // Lifestyle photography for heroes and banners (free Unsplash licence).
 export const IMAGES = {

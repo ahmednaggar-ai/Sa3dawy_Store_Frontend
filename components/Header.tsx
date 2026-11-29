@@ -100,7 +100,7 @@ export default function Header({ groups, bikeCategories, phone }: Props) {
           </button>
 
           <Link href="/" className={s.logo} aria-label="Sa3dawy Store home" onClick={closeAll} onMouseEnter={closeSoon}>
-            <Image src="/logo.png" alt="Sa3dawy Store" width={194} height={44} priority />
+            <Image src="/logo.png" alt="Sa3dawy Store" width={194} height={44} priority unoptimized />
           </Link>
 
           <nav className={s.nav} aria-label="Main">
@@ -252,7 +252,7 @@ export default function Header({ groups, bikeCategories, phone }: Props) {
       <div className={`${s.drawerScrim} ${drawer ? s.scrimOn : ""}`} onClick={() => setDrawer(false)} aria-hidden />
       <aside className={`${s.drawer} ${drawer ? s.drawerOpen : ""}`} aria-label="Menu" aria-hidden={!drawer}>
         <div className={s.drawerHead}>
-          <Image src="/logo.png" alt="Sa3dawy Store" width={150} height={34} />
+          <Image src="/logo.png" alt="Sa3dawy Store" width={150} height={34} unoptimized />
           <button className={s.iconBtn} aria-label="Close menu" onClick={() => setDrawer(false)}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M6 6l12 12M18 6 6 18" />

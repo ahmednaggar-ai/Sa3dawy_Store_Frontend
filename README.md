@@ -26,7 +26,8 @@ npm run import:build    # only rebuild lib/catalog.json from the downloaded file
   `GROUPS` at the top of `scripts/import-sa3dawy.mjs`.
 - The import cleans titles: the store code (`CODE:2510274`, `CO : 454832` ...) becomes a separate `code` field
   (searchable), and the brand is detected from the title since every product's Shopify vendor is the store itself.
-- Product images are served straight from Shopify's CDN (resized via `lib/image-loader.ts`).
+- All images (Shopify products, sa3dawy.com showroom photos, Unsplash) go through Next's built-in image optimizer:
+  resized to the displayed size, converted to AVIF/WebP and cached. Allowed hosts are in `next.config.ts`.
 - Long term, `lib/data.ts` can call the Shopify Storefront API directly instead of reading the JSON file.
   Every page goes through the functions in that file.
 
